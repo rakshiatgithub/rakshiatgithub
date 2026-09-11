@@ -29,7 +29,8 @@
 - AI Intern @ Infosys
 - WEB Developement Intern @ Inventeron Technologies pvt ltd
 - AI Trainee @ SystemTron
-- 
+
+  
 ## 📫 Reach Me
 Linkedin: [LinkedIn](https://www.linkedin.com/in/rakshitha-r-673611293/)
 Email: rakshitha73490@gmail.com
