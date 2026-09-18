@@ -13,6 +13,7 @@
 - Linux
 - Git & GitHub
 - MySQL
+- RESTAPIs
 - MongoDB
 - Docker
 
