@@ -21,7 +21,6 @@
 
 🚀 Projects
 - [AI Based Legal Document Summarization using RAG and LangChain](https://github.com/rakshiatgithub/Info_project)
-- [Multi-Agent LLM Research Assistant](https://github.com/rakshiatgithub/multi-agent-ai)
 - [CareerConnect-Job-Portal](https://github.com/rakshiatgithub/CareerConnect-Job-Portal)
 - [Personalized Bolg Application](https://github.com/rakshiatgithub/blog-app-using-rest-api-and-crud-ops)
 - [Smart Budgeting Assistant](https://github.com/rakshiatgithub/iAccelerate-SmartBudget)
