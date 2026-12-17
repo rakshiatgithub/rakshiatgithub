@@ -24,6 +24,7 @@
 - [CareerConnect-Job-Portal](https://github.com/rakshiatgithub/CareerConnect-Job-Portal)
 - [Personalized Bolg Application](https://github.com/rakshiatgithub/blog-app-using-rest-api-and-crud-ops)
 - [Smart Budgeting Assistant](https://github.com/rakshiatgithub/iAccelerate-SmartBudget)
+- [Multi-Agent LLM Research Assistant]()
 
 
 🏆 Experience
