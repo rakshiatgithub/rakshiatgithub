@@ -7,7 +7,7 @@
 💻 Skills
 - Python
 - Java
-- AI,ML,DL,NLP,RAG,LangChain,Langsmith
+- AI,ML,DL,NLP,RAG,LangChain
 - HTML, CSS, JavaScript, Bootstrap
 - Node.js, Express.js, EJS
 - SQL
