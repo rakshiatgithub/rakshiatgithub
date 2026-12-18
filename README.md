@@ -5,8 +5,9 @@
 🎓 B.E. Computer Science & Artificial Intelligence (2022-2026) 8.89 CGPA
 
 💻 Skills
-- Java
 - Python
+- Java
+- AI,ML,DL,NLP,RAG,LangChain,Langsmith
 - HTML, CSS, JavaScript, Bootstrap
 - Node.js, Express.js, EJS
 - SQL
