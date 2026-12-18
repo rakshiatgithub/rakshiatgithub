@@ -13,6 +13,7 @@
 - SQL
 - Linux
 - Git & GitHub
+- FastApi
 - MySQL
 - RESTAPIs
 - MongoDB
